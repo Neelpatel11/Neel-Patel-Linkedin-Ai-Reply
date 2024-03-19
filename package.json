@@ -5,8 +5,8 @@
   "description": "Plasmo tailwind ts react chrome extension boilerplate",
   "author": "GorvGoyl",
   "scripts": {
-    "dev": "plasmo dev",
-    "build": "plasmo build",
+    "dev": "node init && plasmo dev",
+    "build": "node init && plasmo build",
     "package": "plasmo package"
   },
   "dependencies": {
